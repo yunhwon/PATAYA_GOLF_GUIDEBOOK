@@ -1,250 +1,249 @@
 {
   "course_id": "siam-plantation",
   "course_name": "Siam Country Club - Plantation",
-  "routing": "Tapioca/Pineapple",
   "source_url": "https://siamcountryclub.com/plantation/",
-  "source_note": "27홀 중 Tapioca/Pineapple 18홀 (TheGrint 스코어카드 기준)",
-  "status": "verified_hole_data",
+  "source_note": "27홀",
+  "status": "template_pending_verification",
   "totals": {
-    "par": 72,
+    "par": null,
     "yardage": {
-      "black": 7418,
-      "blue": 6865,
-      "white": 6135,
-      "red": 5152
+      "black": null,
+      "blue": null,
+      "white": null,
+      "red": null
     }
   },
   "holes": [
     {
       "hole": 1,
-      "par": 4,
-      "handicap": 13,
+      "par": null,
+      "handicap": null,
       "yardage": {
-        "black": 424,
-        "blue": 387,
-        "white": 352,
-        "red": 262
+        "black": null,
+        "blue": null,
+        "white": null,
+        "red": null
       },
       "layout_image": "layouts/siam-plantation/hole_01.webp",
       "notes": ""
     },
     {
       "hole": 2,
-      "par": 5,
-      "handicap": 15,
+      "par": null,
+      "handicap": null,
       "yardage": {
-        "black": 612,
-        "blue": 577,
-        "white": 507,
-        "red": 430
+        "black": null,
+        "blue": null,
+        "white": null,
+        "red": null
       },
       "layout_image": "layouts/siam-plantation/hole_02.webp",
       "notes": ""
     },
     {
       "hole": 3,
-      "par": 3,
-      "handicap": 9,
+      "par": null,
+      "handicap": null,
       "yardage": {
-        "black": 235,
-        "blue": 206,
-        "white": 171,
-        "red": 122
+        "black": null,
+        "blue": null,
+        "white": null,
+        "red": null
       },
       "layout_image": "layouts/siam-plantation/hole_03.webp",
       "notes": ""
     },
     {
       "hole": 4,
-      "par": 5,
-      "handicap": 5,
+      "par": null,
+      "handicap": null,
       "yardage": {
-        "black": 582,
-        "blue": 558,
-        "white": 521,
-        "red": 437
+        "black": null,
+        "blue": null,
+        "white": null,
+        "red": null
       },
       "layout_image": "layouts/siam-plantation/hole_04.webp",
       "notes": ""
     },
     {
       "hole": 5,
-      "par": 4,
-      "handicap": 11,
+      "par": null,
+      "handicap": null,
       "yardage": {
-        "black": 396,
-        "blue": 365,
-        "white": 342,
-        "red": 300
+        "black": null,
+        "blue": null,
+        "white": null,
+        "red": null
       },
       "layout_image": "layouts/siam-plantation/hole_05.webp",
       "notes": ""
     },
     {
       "hole": 6,
-      "par": 4,
-      "handicap": 1,
+      "par": null,
+      "handicap": null,
       "yardage": {
-        "black": 443,
-        "blue": 424,
-        "white": 356,
-        "red": 315
+        "black": null,
+        "blue": null,
+        "white": null,
+        "red": null
       },
       "layout_image": "layouts/siam-plantation/hole_06.webp",
       "notes": ""
     },
     {
       "hole": 7,
-      "par": 3,
-      "handicap": 17,
+      "par": null,
+      "handicap": null,
       "yardage": {
-        "black": 172,
-        "blue": 145,
-        "white": 127,
-        "red": 101
+        "black": null,
+        "blue": null,
+        "white": null,
+        "red": null
       },
       "layout_image": "layouts/siam-plantation/hole_07.webp",
       "notes": ""
     },
     {
       "hole": 8,
-      "par": 4,
-      "handicap": 7,
+      "par": null,
+      "handicap": null,
       "yardage": {
-        "black": 467,
-        "blue": 425,
-        "white": 384,
-        "red": 335
+        "black": null,
+        "blue": null,
+        "white": null,
+        "red": null
       },
       "layout_image": "layouts/siam-plantation/hole_08.webp",
       "notes": ""
     },
     {
       "hole": 9,
-      "par": 4,
-      "handicap": 3,
+      "par": null,
+      "handicap": null,
       "yardage": {
-        "black": 435,
-        "blue": 397,
-        "white": 360,
-        "red": 314
+        "black": null,
+        "blue": null,
+        "white": null,
+        "red": null
       },
       "layout_image": "layouts/siam-plantation/hole_09.webp",
       "notes": ""
     },
     {
       "hole": 10,
-      "par": 4,
-      "handicap": 10,
+      "par": null,
+      "handicap": null,
       "yardage": {
-        "black": 407,
-        "blue": 378,
-        "white": 291,
-        "red": 252
+        "black": null,
+        "blue": null,
+        "white": null,
+        "red": null
       },
       "layout_image": "layouts/siam-plantation/hole_10.webp",
       "notes": ""
     },
     {
       "hole": 11,
-      "par": 5,
-      "handicap": 16,
+      "par": null,
+      "handicap": null,
       "yardage": {
-        "black": 567,
-        "blue": 539,
-        "white": 475,
-        "red": 429
+        "black": null,
+        "blue": null,
+        "white": null,
+        "red": null
       },
       "layout_image": "layouts/siam-plantation/hole_11.webp",
       "notes": ""
     },
     {
       "hole": 12,
-      "par": 3,
-      "handicap": 6,
+      "par": null,
+      "handicap": null,
       "yardage": {
-        "black": 235,
-        "blue": 197,
-        "white": 175,
-        "red": 114
+        "black": null,
+        "blue": null,
+        "white": null,
+        "red": null
       },
       "layout_image": "layouts/siam-plantation/hole_12.webp",
       "notes": ""
     },
     {
       "hole": 13,
-      "par": 4,
-      "handicap": 8,
+      "par": null,
+      "handicap": null,
       "yardage": {
-        "black": 407,
-        "blue": 375,
-        "white": 339,
-        "red": 270
+        "black": null,
+        "blue": null,
+        "white": null,
+        "red": null
       },
       "layout_image": "layouts/siam-plantation/hole_13.webp",
       "notes": ""
     },
     {
       "hole": 14,
-      "par": 4,
-      "handicap": 18,
+      "par": null,
+      "handicap": null,
       "yardage": {
-        "black": 372,
-        "blue": 349,
-        "white": 320,
-        "red": 286
+        "black": null,
+        "blue": null,
+        "white": null,
+        "red": null
       },
       "layout_image": "layouts/siam-plantation/hole_14.webp",
       "notes": ""
     },
     {
       "hole": 15,
-      "par": 5,
-      "handicap": 4,
+      "par": null,
+      "handicap": null,
       "yardage": {
-        "black": 580,
-        "blue": 551,
-        "white": 514,
-        "red": 439
+        "black": null,
+        "blue": null,
+        "white": null,
+        "red": null
       },
       "layout_image": "layouts/siam-plantation/hole_15.webp",
       "notes": ""
     },
     {
       "hole": 16,
-      "par": 4,
-      "handicap": 2,
+      "par": null,
+      "handicap": null,
       "yardage": {
-        "black": 463,
-        "blue": 423,
-        "white": 384,
-        "red": 325
+        "black": null,
+        "blue": null,
+        "white": null,
+        "red": null
       },
       "layout_image": "layouts/siam-plantation/hole_16.webp",
       "notes": ""
     },
     {
       "hole": 17,
-      "par": 3,
-      "handicap": 14,
+      "par": null,
+      "handicap": null,
       "yardage": {
-        "black": 184,
-        "blue": 165,
-        "white": 151,
-        "red": 118
+        "black": null,
+        "blue": null,
+        "white": null,
+        "red": null
       },
       "layout_image": "layouts/siam-plantation/hole_17.webp",
       "notes": ""
     },
     {
       "hole": 18,
-      "par": 4,
-      "handicap": 12,
+      "par": null,
+      "handicap": null,
       "yardage": {
-        "black": 437,
-        "blue": 404,
-        "white": 366,
-        "red": 303
+        "black": null,
+        "blue": null,
+        "white": null,
+        "red": null
       },
       "layout_image": "layouts/siam-plantation/hole_18.webp",
       "notes": ""

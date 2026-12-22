@@ -1,0 +1,252 @@
+{
+  "course_id": "siam-waterside",
+  "course_name": "Siam Country Club - Waterside",
+  "source_url": "https://siamcountryclub.com/waterside/",
+  "source_note": "18홀",
+  "status": "template_pending_verification",
+  "totals": {
+    "par": null,
+    "yardage": {
+      "black": null,
+      "blue": null,
+      "white": null,
+      "red": null
+    }
+  },
+  "holes": [
+    {
+      "hole": 1,
+      "par": null,
+      "handicap": null,
+      "yardage": {
+        "black": null,
+        "blue": null,
+        "white": null,
+        "red": null
+      },
+      "layout_image": "layouts/siam-waterside/hole_01.webp",
+      "notes": ""
+    },
+    {
+      "hole": 2,
+      "par": null,
+      "handicap": null,
+      "yardage": {
+        "black": null,
+        "blue": null,
+        "white": null,
+        "red": null
+      },
+      "layout_image": "layouts/siam-waterside/hole_02.webp",
+      "notes": ""
+    },
+    {
+      "hole": 3,
+      "par": null,
+      "handicap": null,
+      "yardage": {
+        "black": null,
+        "blue": null,
+        "white": null,
+        "red": null
+      },
+      "layout_image": "layouts/siam-waterside/hole_03.webp",
+      "notes": ""
+    },
+    {
+      "hole": 4,
+      "par": null,
+      "handicap": null,
+      "yardage": {
+        "black": null,
+        "blue": null,
+        "white": null,
+        "red": null
+      },
+      "layout_image": "layouts/siam-waterside/hole_04.webp",
+      "notes": ""
+    },
+    {
+      "hole": 5,
+      "par": null,
+      "handicap": null,
+      "yardage": {
+        "black": null,
+        "blue": null,
+        "white": null,
+        "red": null
+      },
+      "layout_image": "layouts/siam-waterside/hole_05.webp",
+      "notes": ""
+    },
+    {
+      "hole": 6,
+      "par": null,
+      "handicap": null,
+      "yardage": {
+        "black": null,
+        "blue": null,
+        "white": null,
+        "red": null
+      },
+      "layout_image": "layouts/siam-waterside/hole_06.webp",
+      "notes": ""
+    },
+    {
+      "hole": 7,
+      "par": null,
+      "handicap": null,
+      "yardage": {
+        "black": null,
+        "blue": null,
+        "white": null,
+        "red": null
+      },
+      "layout_image": "layouts/siam-waterside/hole_07.webp",
+      "notes": ""
+    },
+    {
+      "hole": 8,
+      "par": null,
+      "handicap": null,
+      "yardage": {
+        "black": null,
+        "blue": null,
+        "white": null,
+        "red": null
+      },
+      "layout_image": "layouts/siam-waterside/hole_08.webp",
+      "notes": ""
+    },
+    {
+      "hole": 9,
+      "par": null,
+      "handicap": null,
+      "yardage": {
+        "black": null,
+        "blue": null,
+        "white": null,
+        "red": null
+      },
+      "layout_image": "layouts/siam-waterside/hole_09.webp",
+      "notes": ""
+    },
+    {
+      "hole": 10,
+      "par": null,
+      "handicap": null,
+      "yardage": {
+        "black": null,
+        "blue": null,
+        "white": null,
+        "red": null
+      },
+      "layout_image": "layouts/siam-waterside/hole_10.webp",
+      "notes": ""
+    },
+    {
+      "hole": 11,
+      "par": null,
+      "handicap": null,
+      "yardage": {
+        "black": null,
+        "blue": null,
+        "white": null,
+        "red": null
+      },
+      "layout_image": "layouts/siam-waterside/hole_11.webp",
+      "notes": ""
+    },
+    {
+      "hole": 12,
+      "par": null,
+      "handicap": null,
+      "yardage": {
+        "black": null,
+        "blue": null,
+        "white": null,
+        "red": null
+      },
+      "layout_image": "layouts/siam-waterside/hole_12.webp",
+      "notes": ""
+    },
+    {
+      "hole": 13,
+      "par": null,
+      "handicap": null,
+      "yardage": {
+        "black": null,
+        "blue": null,
+        "white": null,
+        "red": null
+      },
+      "layout_image": "layouts/siam-waterside/hole_13.webp",
+      "notes": ""
+    },
+    {
+      "hole": 14,
+      "par": null,
+      "handicap": null,
+      "yardage": {
+        "black": null,
+        "blue": null,
+        "white": null,
+        "red": null
+      },
+      "layout_image": "layouts/siam-waterside/hole_14.webp",
+      "notes": ""
+    },
+    {
+      "hole": 15,
+      "par": null,
+      "handicap": null,
+      "yardage": {
+        "black": null,
+        "blue": null,
+        "white": null,
+        "red": null
+      },
+      "layout_image": "layouts/siam-waterside/hole_15.webp",
+      "notes": ""
+    },
+    {
+      "hole": 16,
+      "par": null,
+      "handicap": null,
+      "yardage": {
+        "black": null,
+        "blue": null,
+        "white": null,
+        "red": null
+      },
+      "layout_image": "layouts/siam-waterside/hole_16.webp",
+      "notes": ""
+    },
+    {
+      "hole": 17,
+      "par": null,
+      "handicap": null,
+      "yardage": {
+        "black": null,
+        "blue": null,
+        "white": null,
+        "red": null
+      },
+      "layout_image": "layouts/siam-waterside/hole_17.webp",
+      "notes": ""
+    },
+    {
+      "hole": 18,
+      "par": null,
+      "handicap": null,
+      "yardage": {
+        "black": null,
+        "blue": null,
+        "white": null,
+        "red": null
+      },
+      "layout_image": "layouts/siam-waterside/hole_18.webp",
+      "notes": ""
+    }
+  ]
+}

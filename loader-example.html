@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <title>파타야 골프장 스코어카드 & 레이아웃 로더</title>
+</head>
+<body>
+  <select id="courseSelect"></select>
+  <div id="meta"></div>
+  <div id="holes"></div>
+
+  <script>
+    // GitHub Pages 또는 raw URL 루트로 교체해서 사용하세요.
+    const DATA_ROOT = '.';
+
+    async function init() {
+      const res = await fetch(`${DATA_ROOT}/courses.json`);
+      const data = await res.json();
+      const select = document.getElementById('courseSelect');
+
+      data.courses.forEach(c => {
+        const opt = document.createElement('option');
+        opt.value = c.id;
+        opt.textContent = `${c.order}. ${c.name}`;
+        select.appendChild(opt);
+      });
+
+      const loadCourse = async (id) => {
+        const scRes = await fetch(`${DATA_ROOT}/scorecards/${id}.json`);
+        const sc = await scRes.json();
+        document.getElementById('meta').textContent =
+          `${sc.course_name} | 상태: ${sc.status} | 출처: ${sc.source_url || ''}`;
+
+        const holesEl = document.getElementById('holes');
+        holesEl.innerHTML = sc.holes.map(h => `
+          <div style="margin:8px 0;">
+            <strong>${h.hole}홀</strong> (Par: ${h.par ?? '-'}, HDCP: ${h.handicap ?? '-'})
+            <img src="${DATA_ROOT}/${h.layout_image}" alt="${sc.course_name} ${h.hole}홀" style="max-width:240px;display:block;" onerror="this.style.display='none'" />
+          </div>
+        `).join('');
+      };
+
+      select.addEventListener('change', e => loadCourse(e.target.value));
+      if (data.courses[0]) loadCourse(data.courses[0].id);
+    }
+
+    init();
+  </script>
+</body>
+</html>

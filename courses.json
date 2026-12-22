@@ -1,0 +1,126 @@
+{
+  "source_file": "파타야 골프장 리스트 v6.xlsx",
+  "scope": "top_10_courses",
+  "courses": [
+    {
+      "id": "siam-plantation",
+      "order": 1,
+      "name": "Siam Country Club - Plantation",
+      "distance_time": "차로 20분",
+      "zone_70km": "범위 내",
+      "url": "https://siamcountryclub.com/plantation/",
+      "note": "27홀",
+      "scorecard_path": "scorecards/siam-plantation.json",
+      "layouts_dir": "layouts/siam-plantation/",
+      "verified_hole_data": false
+    },
+    {
+      "id": "siam-waterside",
+      "order": 2,
+      "name": "Siam Country Club - Waterside",
+      "distance_time": "차로 30분",
+      "zone_70km": "범위 내",
+      "url": "https://siamcountryclub.com/waterside/",
+      "note": "18홀",
+      "scorecard_path": "scorecards/siam-waterside.json",
+      "layouts_dir": "layouts/siam-waterside/",
+      "verified_hole_data": false
+    },
+    {
+      "id": "siam-old",
+      "order": 3,
+      "name": "Siam Country Club - Old Course",
+      "distance_time": "차로 25분",
+      "zone_70km": "범위 내",
+      "url": "https://siamcountryclub.com/old-course/",
+      "note": "18홀",
+      "scorecard_path": "scorecards/siam-old.json",
+      "layouts_dir": "layouts/siam-old/",
+      "verified_hole_data": false
+    },
+    {
+      "id": "siam-rolling-hills",
+      "order": 4,
+      "name": "Siam Country Club - Rolling Hills",
+      "distance_time": "차로 30분",
+      "zone_70km": "범위 내",
+      "url": "https://siamcountryclub.com/rolling-hills/",
+      "note": null,
+      "scorecard_path": "scorecards/siam-rolling-hills.json",
+      "layouts_dir": "layouts/siam-rolling-hills/",
+      "verified_hole_data": false
+    },
+    {
+      "id": "laem-chabang",
+      "order": 5,
+      "name": "Laem Chabang International CC",
+      "distance_time": "차로 30분",
+      "zone_70km": "범위 내",
+      "url": "https://www.laemchabanggolf.com",
+      "note": "27홀, 잭 니클라우스 설계",
+      "scorecard_path": "scorecards/laem-chabang.json",
+      "layouts_dir": "layouts/laem-chabang/",
+      "verified_hole_data": false
+    },
+    {
+      "id": "phoenix-gold",
+      "order": 6,
+      "name": "Phoenix Gold Golf & CC",
+      "distance_time": "차로 30분",
+      "zone_70km": "범위 내",
+      "url": "https://www.phoenixgoldgolf.com",
+      "note": "27홀",
+      "scorecard_path": "scorecards/phoenix-gold.json",
+      "layouts_dir": "layouts/phoenix-gold/",
+      "verified_hole_data": false
+    },
+    {
+      "id": "pattaya-cc",
+      "order": 7,
+      "name": "Pattaya Country Club & Resort",
+      "distance_time": "차로 25분",
+      "zone_70km": "범위 내",
+      "url": "https://www.pattayacountryclub.com/",
+      "note": "18홀",
+      "scorecard_path": "scorecards/pattaya-cc.json",
+      "layouts_dir": "layouts/pattaya-cc/",
+      "verified_hole_data": false
+    },
+    {
+      "id": "burapha",
+      "order": 8,
+      "name": "Burapha Golf Club",
+      "distance_time": "약 24km, 30분",
+      "zone_70km": "범위 내",
+      "url": "https://www.buraphagolfthailand.com",
+      "note": "36홀",
+      "scorecard_path": "scorecards/burapha.json",
+      "layouts_dir": "layouts/burapha/",
+      "verified_hole_data": false
+    },
+    {
+      "id": "chee-chan",
+      "order": 9,
+      "name": "Chee Chan Golf Resort",
+      "distance_time": "차로 40분",
+      "zone_70km": "범위 내",
+      "url": "https://cheechangolf.com/the-course/",
+      "note": null,
+      "scorecard_path": "scorecards/chee-chan.json",
+      "layouts_dir": "layouts/chee-chan/",
+      "verified_hole_data": false
+    },
+    {
+      "id": "pattana",
+      "order": 10,
+      "name": "Pattana Golf Club & Resort",
+      "distance_time": "약 22km, 45분",
+      "zone_70km": "범위 내",
+      "url": "https://pattana.co.th/golf-course/",
+      "note": "27홀",
+      "scorecard_path": "scorecards/pattana.json",
+      "layouts_dir": "layouts/pattana/",
+      "verified_hole_data": false
+    }
+  ]
+}

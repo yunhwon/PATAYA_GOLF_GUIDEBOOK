@@ -1,0 +1,252 @@
+{
+  "course_id": "laem-chabang",
+  "course_name": "Laem Chabang International CC",
+  "source_url": "https://www.laemchabanggolf.com",
+  "source_note": "27홀, 잭 니클라우스 설계",
+  "status": "template_pending_verification",
+  "totals": {
+    "par": null,
+    "yardage": {
+      "black": null,
+      "blue": null,
+      "white": null,
+      "red": null
+    }
+  },
+  "holes": [
+    {
+      "hole": 1,
+      "par": null,
+      "handicap": null,
+      "yardage": {
+        "black": null,
+        "blue": null,
+        "white": null,
+        "red": null
+      },
+      "layout_image": "layouts/laem-chabang/hole_01.webp",
+      "notes": ""
+    },
+    {
+      "hole": 2,
+      "par": null,
+      "handicap": null,
+      "yardage": {
+        "black": null,
+        "blue": null,
+        "white": null,
+        "red": null
+      },
+      "layout_image": "layouts/laem-chabang/hole_02.webp",
+      "notes": ""
+    },
+    {
+      "hole": 3,
+      "par": null,
+      "handicap": null,
+      "yardage": {
+        "black": null,
+        "blue": null,
+        "white": null,
+        "red": null
+      },
+      "layout_image": "layouts/laem-chabang/hole_03.webp",
+      "notes": ""
+    },
+    {
+      "hole": 4,
+      "par": null,
+      "handicap": null,
+      "yardage": {
+        "black": null,
+        "blue": null,
+        "white": null,
+        "red": null
+      },
+      "layout_image": "layouts/laem-chabang/hole_04.webp",
+      "notes": ""
+    },
+    {
+      "hole": 5,
+      "par": null,
+      "handicap": null,
+      "yardage": {
+        "black": null,
+        "blue": null,
+        "white": null,
+        "red": null
+      },
+      "layout_image": "layouts/laem-chabang/hole_05.webp",
+      "notes": ""
+    },
+    {
+      "hole": 6,
+      "par": null,
+      "handicap": null,
+      "yardage": {
+        "black": null,
+        "blue": null,
+        "white": null,
+        "red": null
+      },
+      "layout_image": "layouts/laem-chabang/hole_06.webp",
+      "notes": ""
+    },
+    {
+      "hole": 7,
+      "par": null,
+      "handicap": null,
+      "yardage": {
+        "black": null,
+        "blue": null,
+        "white": null,
+        "red": null
+      },
+      "layout_image": "layouts/laem-chabang/hole_07.webp",
+      "notes": ""
+    },
+    {
+      "hole": 8,
+      "par": null,
+      "handicap": null,
+      "yardage": {
+        "black": null,
+        "blue": null,
+        "white": null,
+        "red": null
+      },
+      "layout_image": "layouts/laem-chabang/hole_08.webp",
+      "notes": ""
+    },
+    {
+      "hole": 9,
+      "par": null,
+      "handicap": null,
+      "yardage": {
+        "black": null,
+        "blue": null,
+        "white": null,
+        "red": null
+      },
+      "layout_image": "layouts/laem-chabang/hole_09.webp",
+      "notes": ""
+    },
+    {
+      "hole": 10,
+      "par": null,
+      "handicap": null,
+      "yardage": {
+        "black": null,
+        "blue": null,
+        "white": null,
+        "red": null
+      },
+      "layout_image": "layouts/laem-chabang/hole_10.webp",
+      "notes": ""
+    },
+    {
+      "hole": 11,
+      "par": null,
+      "handicap": null,
+      "yardage": {
+        "black": null,
+        "blue": null,
+        "white": null,
+        "red": null
+      },
+      "layout_image": "layouts/laem-chabang/hole_11.webp",
+      "notes": ""
+    },
+    {
+      "hole": 12,
+      "par": null,
+      "handicap": null,
+      "yardage": {
+        "black": null,
+        "blue": null,
+        "white": null,
+        "red": null
+      },
+      "layout_image": "layouts/laem-chabang/hole_12.webp",
+      "notes": ""
+    },
+    {
+      "hole": 13,
+      "par": null,
+      "handicap": null,
+      "yardage": {
+        "black": null,
+        "blue": null,
+        "white": null,
+        "red": null
+      },
+      "layout_image": "layouts/laem-chabang/hole_13.webp",
+      "notes": ""
+    },
+    {
+      "hole": 14,
+      "par": null,
+      "handicap": null,
+      "yardage": {
+        "black": null,
+        "blue": null,
+        "white": null,
+        "red": null
+      },
+      "layout_image": "layouts/laem-chabang/hole_14.webp",
+      "notes": ""
+    },
+    {
+      "hole": 15,
+      "par": null,
+      "handicap": null,
+      "yardage": {
+        "black": null,
+        "blue": null,
+        "white": null,
+        "red": null
+      },
+      "layout_image": "layouts/laem-chabang/hole_15.webp",
+      "notes": ""
+    },
+    {
+      "hole": 16,
+      "par": null,
+      "handicap": null,
+      "yardage": {
+        "black": null,
+        "blue": null,
+        "white": null,
+        "red": null
+      },
+      "layout_image": "layouts/laem-chabang/hole_16.webp",
+      "notes": ""
+    },
+    {
+      "hole": 17,
+      "par": null,
+      "handicap": null,
+      "yardage": {
+        "black": null,
+        "blue": null,
+        "white": null,
+        "red": null
+      },
+      "layout_image": "layouts/laem-chabang/hole_17.webp",
+      "notes": ""
+    },
+    {
+      "hole": 18,
+      "par": null,
+      "handicap": null,
+      "yardage": {
+        "black": null,
+        "blue": null,
+        "white": null,
+        "red": null
+      },
+      "layout_image": "layouts/laem-chabang/hole_18.webp",
+      "notes": ""
+    }
+  ]
+}
